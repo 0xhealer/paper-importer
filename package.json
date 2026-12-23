@@ -1,11 +1,11 @@
 {
-  "name": "inkdrop-paperimporter",
+  "name": "paper-importer",
   "type": "module",
   "main": "./lib/index.cjs",
   "version": "0.1.0",
   "description": "Import arXiv papers into Inkdrop as structured research notes.",
   "keywords": [],
-  "repository": "https://github.com/0xhealer/inkdrop-paperimporter",
+  "repository": "https://github.com/0xhealer/paper-importer",
   "license": "MIT",
   "files": [
     "keymaps",
