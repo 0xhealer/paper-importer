@@ -1,0 +1,18 @@
+{
+  "menu": [
+    {
+      "label": "Plugins",
+      "submenu": [
+        {
+          "label": "Paper Importer",
+          "submenu": [
+            {
+              "label": "Import from arXiv",
+              "command": "paper-importer:import"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
