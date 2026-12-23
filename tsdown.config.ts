@@ -3,11 +3,12 @@ import { defineConfig } from 'tsdown'
 export default defineConfig({
   entry: ['src/index.ts'],
   outDir: 'lib',
-  format: ['esm'],
+  format: ['cjs'],
   minify: true,
   sourcemap: true,
   clean: true,
-  outExtensions: () => ({ js: '.js' }),
+  outExtensions: () => ({ js: '.cjs' }),
+  outputOptions: { exports: 'default' },
   treeshake: true,
   deps: {
     neverBundle: [

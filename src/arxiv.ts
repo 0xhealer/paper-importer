@@ -18,8 +18,7 @@ async function fetchFeed(url: URL): Promise<string> {
     if (!response.ok) throw new Error(`HTTP ${response.status}`)
     return await response.text()
   } catch (err) {
-    // arXiv can omit CORS headers. Inkdrop 6.5's Electron renderer still
-    // exposes Node built-ins; use HTTPS only when browser fetch is blocked.
+    // Some arXiv responses lack the CORS headers required by browser fetch.
     const host = globalThis as typeof globalThis & { require?: (name: 'node:https') => typeof import('node:https') }
     if (!(err instanceof TypeError) || !host.require) throw err
     const https = host.require('node:https')

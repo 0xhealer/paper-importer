@@ -1,7 +1,7 @@
 {
   "name": "inkdrop-paperimporter",
   "type": "module",
-  "main": "./lib/index.js",
+  "main": "./lib/index.cjs",
   "version": "0.1.0",
   "description": "Import arXiv papers into Inkdrop as structured research notes.",
   "keywords": [],
@@ -9,7 +9,7 @@
   "license": "MIT",
   "files": ["keymaps", "lib", "menus", "styles"],
   "styleSheets": ["inkdrop-paperimporter.css"],
-  "engines": { "inkdrop": "^6.5.0" },
+  "engines": { "inkdrop": "^6.4.0" },
   "scripts": {
     "dev": "tsdown --watch",
     "build": "tsdown",
